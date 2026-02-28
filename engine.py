@@ -1,6 +1,3 @@
-# 1. INSTALACIÓN DE LIBRERÍAS
-!pip install yfinance pandas matplotlib numpy
-
 import yfinance as yf
 import pandas as pd
 import numpy as np
